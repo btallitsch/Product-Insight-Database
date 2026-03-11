@@ -2,9 +2,7 @@ import React, { useState, useEffect } from 'react';
 import {
   Insight,
   InsightFormData,
-  InsightCategory,
   InsightSource,
-  ConfidenceLevel,
   CATEGORY_LABELS,
   SOURCE_LABELS,
   CONFIDENCE_LABELS,
