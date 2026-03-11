@@ -2,7 +2,7 @@ import React from 'react';
 import { Insight } from '@/types/insight';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
-import { formatDate, formatSource } from '@/utils/formatters';
+import { formatDate } from '@/utils/formatters';
 
 interface InsightDetailProps {
   insight: Insight;
